@@ -3,6 +3,8 @@
 **Modular STM32 engine management platform**  
 **Powered by MaxStriX324**
 
+**Project page:** [AVTOSTAR ECU — overview and development status](https://maxstrix324.github.io/project/avtostar-ecu/) · [Engineering portfolio](https://maxstrix324.github.io/project/).
+
 > Status: concept / hardware and firmware integration planning. This repository does **not** yet contain a tested ECU, ready-to-flash firmware, or released KiCad production files.
 
 AVTOSTAR ECU is a planned family of programmable engine control units for 4-, 6- and 8-cylinder engines. The initial target is an **8-channel reference controller** based on **STM32F407VG** and the [rusEFI](https://github.com/rusefi/rusefi) firmware ecosystem. The first intended test engine is the ZMZ-5234 V8.
@@ -36,6 +38,8 @@ Proposed equipment options: **A** (mechanical throttle), **B** (electronic throt
 | [bom/](bom/) | Purchasing and BOM conventions |
 | [manufacturing/](manufacturing/) | Assembly, fabrication and revision tracking |
 | [mechanical/](mechanical/) | Enclosure, connector and environmental requirements |
+
+For another project in the AVTOSTAR family, see [AVTOSTAR Home](https://github.com/MaxStriX324/avtostar-smart-home), which is developed separately from the ECU platform.
 
 Start with [requirements](docs/requirements.md), [architecture](docs/architecture.md), [GPIO planning](docs/gpio-allocation.md), and the [roadmap](docs/roadmap.md).
 
